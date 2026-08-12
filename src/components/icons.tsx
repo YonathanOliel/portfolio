@@ -32,11 +32,3 @@ export function ArrowIcon({ className }: IconProps) {
     </svg>
   );
 }
-
-export function DownloadIcon({ className }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-      <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16" />
-    </svg>
-  );
-}

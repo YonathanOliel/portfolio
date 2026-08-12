@@ -1,6 +1,6 @@
 import { site } from "../data/site";
 import Reveal from "./Reveal";
-import { DownloadIcon, GithubIcon, LinkedinIcon, MailIcon } from "./icons";
+import { GithubIcon, LinkedinIcon, MailIcon } from "./icons";
 
 export default function Contact() {
   return (
@@ -43,14 +43,6 @@ export default function Contact() {
             >
               <GithubIcon className="h-4 w-4" />
               GitHub
-            </a>
-            <a
-              href={site.resume}
-              download
-              className="inline-flex items-center gap-2 rounded-full border border-hairline bg-panel px-5 py-2.5 text-sm text-ink transition-colors hover:border-ink"
-            >
-              <DownloadIcon className="h-4 w-4" />
-              Download CV
             </a>
           </div>
         </Reveal>

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { hero, site } from "../data/site";
-import { ArrowIcon, DownloadIcon, GithubIcon, LinkedinIcon } from "./icons";
+import { ArrowIcon, GithubIcon, LinkedinIcon } from "./icons";
 
 export default function Hero() {
   return (
@@ -53,12 +53,10 @@ export default function Hero() {
             <ArrowIcon className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
           </a>
           <a
-            href={site.resume}
-            download
+            href="#contact"
             className="inline-flex items-center gap-2 rounded-full border border-hairline bg-panel px-5 py-2.5 text-sm text-ink transition-colors hover:border-ink"
           >
-            <DownloadIcon className="h-4 w-4" />
-            Download CV
+            Get in touch
           </a>
           <div className="ml-1 flex items-center gap-3">
             <a href={site.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="text-body hover:text-ink">

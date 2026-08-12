@@ -7,7 +7,6 @@ export const site = {
   phone: "050 740 4651",
   linkedin: "https://www.linkedin.com/in/jhonny-oliel",
   github: "https://github.com/YonathanOliel",
-  resume: "/Yonathan_Oliel_Solutions_Engineer_CV.pdf",
 };
 
 export const nav = [
