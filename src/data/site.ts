@@ -191,6 +191,59 @@ export const interests: Interest[] = [
   },
 ];
 
+export type RoleFamily = { family: string; note: string; titles: string[] };
+
+// Framed as a few coherent role families, not a wall of job titles.
+export const rolesIntro =
+  "My work sits between engineering and the people using it, so a few role families fit naturally. These are the ones where I add the most value.";
+
+export const roleFamilies: RoleFamily[] = [
+  {
+    family: "Platform and DevOps",
+    note: "Building and running the infrastructure, pipelines and observability behind a platform.",
+    titles: [
+      "DevOps Engineer",
+      "Platform Engineer",
+      "Kubernetes and OpenShift Engineer",
+      "Cloud Infrastructure Engineer",
+      "Site Reliability Engineer",
+      "CI/CD and Automation Engineer",
+    ],
+  },
+  {
+    family: "Solutions Engineering and Architecture",
+    note: "Turning a customer problem into an architecture, then helping the team actually adopt it.",
+    titles: [
+      "Solutions Engineer",
+      "Technical Solutions Engineer",
+      "Solutions Architect",
+      "Technical Consultant",
+      "Customer Solutions Engineer",
+    ],
+  },
+  {
+    family: "Data Platform",
+    note: "The storage, catalog and pipelines that make large datasets usable.",
+    titles: [
+      "Data Platform Engineer",
+      "Data Infrastructure Engineer",
+      "DataOps Engineer",
+      "Cloud Data Engineer",
+    ],
+  },
+  {
+    family: "Technical Customer and Product",
+    note: "Sitting between the platform and the people who depend on it.",
+    titles: [
+      "Technical Customer Success",
+      "Technical Account Manager",
+      "Customer Success Engineer",
+      "Technical Product Manager",
+      "Developer Experience Engineer",
+    ],
+  },
+];
+
 export type Metric = { value: string; label: string };
 
 export const impact: Metric[] = [

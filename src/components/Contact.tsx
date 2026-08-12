@@ -12,8 +12,9 @@ export default function Contact() {
             If any of this lines up with what you are hiring for, I would be glad to talk.
           </h2>
           <p className="mt-5 max-w-xl text-lg text-body">
-            I am based in {site.location} and open to Solutions Engineering, DevOps and technical
-            customer facing roles. The fastest way to reach me is email or LinkedIn.
+            I am based in {site.location} and looking for my next role across the areas above:
+            platform and DevOps, solutions engineering, data platforms and technical customer
+            work. Email or LinkedIn is the quickest way to reach me.
           </p>
         </Reveal>
 
