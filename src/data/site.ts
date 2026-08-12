@@ -63,14 +63,17 @@ export const capabilities: Capability[] = [
     group: "Solutions Engineering",
     note: "The part where a customer problem becomes an architecture.",
     items: [
+      "Solutions Engineering",
+      "Technical Customer Success",
       "Technical discovery",
       "Solution design",
       "System architecture",
       "Technical demos and enablement",
       "Onboarding",
       "Requirements into PRD input",
+      "Stakeholder management",
       "Technical writing",
-      "Customer facing troubleshooting",
+      "Root cause analysis",
     ],
   },
   {
@@ -80,31 +83,49 @@ export const capabilities: Capability[] = [
       "Kubernetes",
       "OpenShift",
       "Docker",
-      "Helm",
+      "Helm charts",
       "YAML",
       "GitLab CI/CD",
-      "Git",
       "CI/CD pipeline design",
+      "Platform engineering",
       "Infrastructure as code",
       "Airflow",
-      "Grafana and Splunk",
-      "Linux and Bash",
+      "Grafana",
+      "Splunk",
+      "Linux",
+      "Bash",
     ],
   },
   {
     group: "Data Platforms",
     note: "Where the datasets actually live.",
     items: [
-      "Data lakes and S3",
+      "Data lakes and Amazon S3",
       "Trino",
-      "Kafka",
+      "Apache Kafka",
       "OpenMetadata",
       "Metadata modeling",
-      "Elasticsearch and Kibana",
-      "PostgreSQL and MongoDB",
+      "Elastic Stack (ELK)",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
       "SQL",
-      "Iceberg and Hive",
+      "Iceberg",
+      "Hive",
       "RBAC and data governance",
+    ],
+  },
+  {
+    group: "Teaching and communication",
+    note: "Years of explaining technical things to people who are not in the room yet.",
+    items: [
+      "Academic tutoring",
+      "Python instruction",
+      "Workshop facilitation",
+      "Public speaking",
+      "Curriculum development",
+      "Mentoring",
+      "Technical training",
     ],
   },
   {
@@ -121,18 +142,53 @@ export const capabilities: Capability[] = [
   },
 ];
 
-// Languages and frameworks I have worked with but do not lead with day to day.
+// Computer science fundamentals from my degree and tutoring.
+export const foundations: string[] = [
+  "Algorithms",
+  "Data structures",
+  "Discrete mathematics",
+  "Theory of computation",
+  "Computer architecture",
+  "Computer networking",
+  "Object oriented programming",
+  "Software development",
+];
+
+// Languages, frameworks and tools I have worked with but do not lead with day to day.
 export const alsoWorkedWith: string[] = [
   "Java",
   "JavaScript",
   "C",
   "C++",
-  "FastAPI",
-  "Django",
-  "React",
-  "Node.js",
-  "REST APIs",
   "HTML and CSS",
+  "Node.js",
+  "Flask",
+  "Django",
+  "FastAPI",
+  "Pandas",
+  "Kivy",
+  "Bootstrap",
+  "jQuery",
+  "PHP",
+  "Kali Linux",
+  "Ethical hacking",
+];
+
+export type Interest = { title: string; body: string };
+
+export const interests: Interest[] = [
+  {
+    title: "Teaching people to code",
+    body: "Alongside the platform work I tutored computer science students in Java, data structures and algorithms, and taught Python to kids as a technology instructor. Explaining a hard idea in plain language is still one of my favorite parts of the job.",
+  },
+  {
+    title: "Building with LLMs and agents",
+    body: "Most of my spare time this past year went into AI projects: a job search agent, a car diagnosis assistant, MCP tools. I learn this by shipping small things and watching where they break.",
+  },
+  {
+    title: "Thinking in architecture",
+    body: "I like the moment a vague problem turns into boxes and arrows. Good architecture is quiet. You mostly notice it when it is missing.",
+  },
 ];
 
 export type Metric = { value: string; label: string };

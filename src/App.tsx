@@ -4,6 +4,7 @@ import About from "./components/About";
 import Impact from "./components/Impact";
 import Work from "./components/Work";
 import Capabilities from "./components/Capabilities";
+import Interests from "./components/Interests";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -18,6 +19,7 @@ export default function App() {
         <Work />
         <About />
         <Capabilities />
+        <Interests />
         <Projects />
         <Contact />
       </main>
