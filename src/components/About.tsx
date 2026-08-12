@@ -9,7 +9,7 @@ export default function About() {
           <Reveal>
             <p className="kicker mb-4">About</p>
             <h2 className="font-serif text-3xl font-medium leading-tight text-ink md:text-4xl">
-              Half the job is the platform. Half of it is the people using the platform.
+              Most engineers focus on building the platform. I care just as much about the people using it.
             </h2>
           </Reveal>
         </div>
@@ -22,6 +22,15 @@ export default function About() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal delay={0.1}>
+            <blockquote className="mt-10 border-l-2 border-accent pl-5">
+              <p className="font-serif text-xl leading-relaxed text-ink md:text-2xl">
+                {about.quote}
+              </p>
+              <footer className="mt-3 text-sm text-muted">A note from something I wrote about architecture</footer>
+            </blockquote>
+          </Reveal>
 
           <div className="mt-12 grid gap-6 sm:grid-cols-3">
             {about.principles.map((pr, i) => (

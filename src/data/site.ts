@@ -48,6 +48,8 @@ export const about = {
       body: "A system nobody understands is a system nobody uses. A lot of my impact came from documentation, enablement and removing friction, not just from code.",
     },
   ],
+  quote:
+    "When architecture is planned badly, the problem is never only technical. It shows up in how stable the system stays, in the customer experience, and in how easily teams can keep moving.",
 };
 
 export type Capability = {
@@ -63,9 +65,11 @@ export const capabilities: Capability[] = [
     items: [
       "Technical discovery",
       "Solution design",
+      "System architecture",
       "Technical demos and enablement",
       "Onboarding",
       "Requirements into PRD input",
+      "Technical writing",
       "Customer facing troubleshooting",
     ],
   },
@@ -77,7 +81,11 @@ export const capabilities: Capability[] = [
       "OpenShift",
       "Docker",
       "Helm",
+      "YAML",
       "GitLab CI/CD",
+      "Git",
+      "CI/CD pipeline design",
+      "Infrastructure as code",
       "Airflow",
       "Grafana and Splunk",
       "Linux and Bash",
@@ -91,8 +99,10 @@ export const capabilities: Capability[] = [
       "Trino",
       "Kafka",
       "OpenMetadata",
+      "Metadata modeling",
       "Elasticsearch and Kibana",
       "PostgreSQL and MongoDB",
+      "SQL",
       "Iceberg and Hive",
       "RBAC and data governance",
     ],
@@ -109,6 +119,20 @@ export const capabilities: Capability[] = [
       "Workflow automation",
     ],
   },
+];
+
+// Languages and frameworks I have worked with but do not lead with day to day.
+export const alsoWorkedWith: string[] = [
+  "Java",
+  "JavaScript",
+  "C",
+  "C++",
+  "FastAPI",
+  "Django",
+  "React",
+  "Node.js",
+  "REST APIs",
+  "HTML and CSS",
 ];
 
 export type Metric = { value: string; label: string };
