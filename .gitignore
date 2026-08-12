@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor / OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# Local analysis helpers and source material, not part of the site
+cv_dump.txt
+extract_cvs.py
+CVs/
+.venv/

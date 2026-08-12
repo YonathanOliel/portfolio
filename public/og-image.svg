@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f6f5f1" />
+  <circle cx="1020" cy="120" r="300" fill="#e5efe9" />
+  <text x="80" y="150" font-family="'JetBrains Mono', monospace" font-size="22" letter-spacing="4" fill="#175c48">SOLUTIONS ENGINEER · TEL AVIV</text>
+  <text x="76" y="300" font-family="Georgia, serif" font-size="82" fill="#191a1d">Yonathan Oliel</text>
+  <text x="80" y="380" font-family="Inter, sans-serif" font-size="30" fill="#42454c">I build the plumbing behind data platforms,</text>
+  <text x="80" y="420" font-family="Inter, sans-serif" font-size="30" fill="#42454c">then help the people using them.</text>
+  <text x="80" y="540" font-family="'JetBrains Mono', monospace" font-size="20" fill="#83868d">Kubernetes · OpenShift · Data Platforms · AI</text>
+</svg>
