@@ -13,3 +13,6 @@ cv_dump.txt
 extract_cvs.py
 CVs/
 .venv/
+
+# TypeScript build info
+*.tsbuildinfo
